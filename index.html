@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% block titulo %}Principal{% endblock %}
+{% block contenido %}
+
+<div style="font-family:Arial; background:#fdf8f2; padding:30px 20px 10px; text-align:center;">
+
+  <img src="../static/img/casahogarnazaredarcoiris.jpg" style="width:400px; border-radius:100%; background:white; padding:8px; box-shadow:0 5px 15px rgba(0,0,0,0.1);">
+
+  <h1 style="color:#2e6b57; font-size:28px; margin-top:15px;">Casa Hogar Nazareos I.A.P.</h1>
+  <p style="color:#7a5a3a; font-size:19px; margin-top:5px; font-weight:bold;">Un hogar lleno de amor, dignidad y cuidado profesional.</p>
+  <p style="color:#666; font-size:16px; margin-top:5px;">La Mejor Casa Hogar para el bienestar, formación y desarrollo de niños.</p>
+
+  <!-- BOTONES MODERADOS -->
+  <div style="display:flex; justify-content:center; gap:15px; margin-top:20px;">
+    <a href="/donaciones" style="background:#e67e22; color:white; padding:12px 26px; border-radius:10px; text-decoration:none; font-weight:bold;">❤️ Donaciones</a>
+    <a href="/nosotros" style="background:#2e6b57; color:white; padding:12px 26px; border-radius:10px; text-decoration:none; font-weight:bold;">Visión y Misión</a>
+  </div>
+
+  <!-- TARJETAS SUAVES -->
+  <div style="display:flex; justify-content:center; gap:18px; flex-wrap:wrap; margin-top:35px;">
+    <div style="background:#fff; width:270px; padding:22px; border-radius:15px; border:1px solid #f0d9b5;">
+      <h3 style="color:#e67e22;">Atención 24/7</h3>
+      <p style="font-size:14px; color:#666; line-height:1.6; margin-top:8px;">Hogar seguro, atención y acompañamiento los 365 días del año.</p>
+    </div>
+    <div style="background:#fff; width:270px; padding:22px; border-radius:15px; border:1px solid #b5e0c8;">
+      <h3 style="color:#2e6b57;">Como en casa</h3>
+      <p style="font-size:14px; color:#666; line-height:1.6; margin-top:8px;">Un lugar similar al hogar pero con actividades propias para ellos.</p>
+    </div>
+    <div style="background:#fff; width:270px; padding:22px; border-radius:15px; border:1px solid #b5d5e8;">
+      <h3 style="color:#2e7a9e;">Convivamos</h3>
+      <p style="font-size:14px; color:#666; line-height:1.6; margin-top:8px;">Actividades recreativas que fortalecen el aprendizaje de nuestros niños.</p>
+    </div>
+  </div>
+
+  <!-- INSTALACIONES MODERADO -->
+  <h2 style="color:#2e6b57; margin-top:45px; font-size:24px;">Nuestras Instalaciones</h2>
+  <div style="display:flex; justify-content:center; gap:18px; flex-wrap:wrap; margin-top:20px;">
+    <div style="background:white; width:300px; border-radius:15px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <img src="../static/img/Ayuda.webp" style="width:100%; height:190px; object-fit:cover;">
+      <p style="padding:12px; font-weight:bold; color:#444;">Ayuda hasta los 18 años</p>
+    </div>
+    <div style="background:white; width:300px; border-radius:15px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <img src="..//static/img/Recreativo.webp" style="width:100%; height:190px; object-fit:cover;">
+      <p style="padding:12px; font-weight:bold; color:#444;">Juegos</p>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}

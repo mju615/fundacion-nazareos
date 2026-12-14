@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block titulo %}{% endblock %}</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../static/css/sytle.css">
+</head>
+
+<body class="unbounded-uniquifier">
+
+    <div class="container-fluid p-0">
+
+        <!-- Barra de navegación -->
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark p-4">
+
+            <div class="container-fluid">
+
+                <img class="rounded-circle p-2"
+                     src="../static/img/casahogarnazareoslogo.jpg"
+                     width="50" alt="Logo">
+
+                <a class="navbar-brand" href="/">
+                    CASA HOGAR NAZAREOS I.A.P
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mynavbar">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="mynavbar">
+
+                    <ul class="navbar-nav me-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">Principal</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/nosotros">Nosotros</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/servicio">Servicios</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/contacto">Contacto</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- Contenido -->
+        <main class="min-vh-100">
+            {% block contenido %}{% endblock %}
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-white text-center py-4">
+
+            <div class="container">
+
+                <div class="row align-items-center gy-4">
+
+                    <!-- Logo -->
+                    <div class="col-12 col-md-3 d-flex justify-content-center">
+
+                        <img
+                            class="rounded-circle p-2"
+                            src="../static/img/casahogarnazareoslogo.jpg"
+                            width="100"
+                            height="100"
+                            alt="Logo Casa Hogar Nazareos">
+
+                    </div>
+
+                    <!-- Redes sociales -->
+                    <div class="col-12 col-md-3">
+
+                        <ul class="list-unstyled mb-0">
+
+                            <li class="mb-2">
+                                <a href="#" class="link-light text-decoration-none">
+                                    Instagram
+                                </a>
+                            </li>
+
+                            <li class="mb-2">
+                                <a href="#" class="link-light text-decoration-none">
+                                    Facebook
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="link-light text-decoration-none">
+                                    TikTok
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- Información -->
+                    <div class="col-12 col-md-4">
+
+                        <p class="mb-0 footer-info">
+                            La solicitud de informes, voluntariado o convivencia
+                            debe agendarse previamente a través de los teléfonos
+                            56 1867 8811 (llamada o WhatsApp) o 55 7246 8530,
+                            o mediante el correo contacto@nazareosiap.org.
+                        </p>
+
+                    </div>
+
+                    <!-- Iconos -->
+                    <div class="col-12 col-md-2">
+
+                        <ul class="list-unstyled d-flex flex-row flex-md-column
+                                   justify-content-center align-items-center mb-0">
+
+                            <li class="m-3">
+                                <a href="https://www.facebook.com/luzdelavida">
+                                    <img width="30"
+                                         src="../static/img/ImagenTelefono.avif"
+                                         alt="Teléfono">
+                                </a>
+                            </li>
+
+                            <li class="m-3">
+                                <a href="https://www.tiktok.com/luzdelavida">
+                                    <img width="30"
+                                         src="../static/img/tok.jpg"
+                                         alt="TikTok">
+                                </a>
+                            </li>
+
+                            <li class="m-3">
+                                <a href="https://www.instagram.com/luzdelavida">
+                                    <img width="30"
+                                         src="../static/img/ig.jpg"
+                                         alt="Instagram">
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
