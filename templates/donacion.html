@@ -1,0 +1,72 @@
+ñ{% extends 'base.html' %}
+{% block titulo %} contacto {% endblock %}
+{% block contenido %}
+<div class="content-fluid">
+    <div class="row p-3 text-center">
+        <h3 class="text-danger p-5">Donaciones</h3>
+        <h4 class="text-verde p-5">Informacion</h4>
+    </div>
+    <div class="row p-4 text-center">
+        <h3 class="text-success">Tipos de Articulos</h3>
+    </div>
+    <div class="row">
+        <div class="col-6 text-center btn-danger">
+            <form action="/mensajes " method="post">
+                <table style="width: 100%;">
+                    <br>
+                    <tr>
+                        <td class="text-end"><label for="nombre">Ropa</label></td>
+                        <td><input style="width: 100%;" type="text" name="nombre" id="nombre" placeholder="Ingresa el tipo de prenda :"></td>
+                    </tr>
+                    <tr>
+                        <td class="text-end"><label for="Telefono">Alimentos</label></td>
+                        <td><input style="width: 100%;" type="number" name="Telefono" id="Telefono"
+                                placeholder="ingresa el tipo de alimento"></td>
+                    </tr>
+                    <tr>
+                        <td class="text-end"><label for="email">Higiene Personal</label></td>
+                        <td><input style="width: 100%;" type="email" name="email" id="email" placeholder="Imgrese el tipo de articulo"></td>
+                    </tr>
+                    <tr>
+                        <td class="text-end"><label for="estancia">Calzado</label></td>
+                        <td><input style="width: 100%;" type="text" name="estancia" id="estancia" placeholder="ingrese el numero"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" class="2 text-center p-3"><input  class="btn btn-success " type="submit" value="Enviar"></td>
+                    </tr>
+
+                </table>
+            </form>
+        </div>
+        <div class="col-6">
+            <ul class="list-unstyled">
+            <ul>
+                <li>
+                Datos de contacto directo(Datos de ejemplo para documentoción):
+                </li>
+                <li>
+                Teléfono Fijo: (55) 56 1867 8811
+                </li>
+                <li>
+                WhatsApp Directo: +55 7246 8530
+                </li>
+                <li>
+                Correo Electrónico: contacto@nazareosiap.org.
+                </li>
+                <li>
+                Las instalaciones de Casa Hogar Nazareos, I.A.P. se encuentran en la zona sur-poniente del municipio de Tultepec, Estado de México, en los límites de la localidad de Santiago Teyahualco y el Ejido La Reyna, una zona con conectividad hacia las vialidades que comunican Tultepec con Coacalco, Tultitlán y Cuautitlán.
+                </li>
+                <li>
+                Debido a que se trata de un Centro de Asistencia Social que resguarda a menores de edad bajo tutela institucional, el acceso a las instalaciones no es libre al público sin cita.
+                </li>
+            </ul>
+            </ul>
+        </div>
+    </div>
+    <div class="row text-center">
+        
+            
+        
+    </div>
+</div>
+{% endblock %}

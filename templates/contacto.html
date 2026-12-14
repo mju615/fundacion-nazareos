@@ -1,0 +1,137 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Contacto{% endblock %}
+
+{% block contenido %}
+
+<div class="contacto container">
+
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+
+        <img src="../static/img/casahogarnazaredarcoiris.jpg" class="imagen-principal" alt="Casa Hogar Nazareos">
+
+        <h1 class="mt-4">¡Estamos para ayudarte!</h1>
+
+        <p>
+            Casa Hogar Nazareos
+            <br>
+            Confianza, seguridad y un trato lleno de amor.
+        </p>
+
+    </div>
+
+    <!-- TITULO -->
+    <div class="text-center mb-4">
+        <h2 class="subtitulo">Contacto y ubicación</h2>
+        <p class="text-secondary">
+            Será un gusto atenderte. Escríbenos y nos pondremos en contacto contigo.
+        </p>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- FORMULARIO -->
+        <div class="col-lg-6">
+
+            <div class="tarjeta">
+
+                <h3>Envíanos un mensaje</h3>
+
+                <form action="/mensajes" method="post">
+
+                    <label for="nombre" class="form-label">Nombre completo</label>
+                    <input class="form-control" type="text" name="nombre" id="nombre" placeholder="Escribe tu nombre"
+                        required>
+
+                    <label for="Telefono" class="form-label">Teléfono o WhatsApp</label>
+                    <input class="form-control" type="tel" name="Telefono" id="Telefono"
+                        placeholder="Tu número de contacto" required>
+
+                    <label for="email" class="form-label">Correo electrónico</label>
+                    <input class="form-control" type="email" name="email" id="email" placeholder="ejemplo@correo.com"
+                        required>
+
+                    <label for="estancia" class="form-label">Tipo de estancia</label>
+                    <select class="form-control" name="estancia" id="estancia" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="Permanente">Permanente</option>
+                        <option value="Temporal">Temporal</option>
+                        <option value="Información">Solicitar información</option>
+                    </select>
+
+                    <div class="text-center mt-3">
+                        <button type="submit" class="btn btn-enviar">
+                            Enviar mensaje
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- INFORMACION -->
+        <div class="col-lg-6">
+
+            <div class="tarjeta">
+
+                <h3>Información de contacto</h3>
+
+                <div class="datos-contacto">
+                    <strong>Teléfono fijo</strong>
+                    <p class="mb-0">(55) 56 1867 8811</p>
+                </div>
+
+                <div class="datos-contacto">
+                    <strong>WhatsApp directo</strong>
+                    <p class="mb-0">+55 7246 8530</p>
+                </div>
+
+                <div class="datos-contacto">
+                    <strong>Correo electrónico</strong>
+                    <p class="mb-0">contacto@nazareosiap.org</p>
+                </div>
+
+                <div class="datos-contacto">
+                    <strong>Ubicación</strong>
+                    <p class="mb-0">
+                        Zona sur-poniente de Tultepec,
+                        Estado de México, en los límites de Santiago
+                        Teyahualco y el Ejido La Reyna.
+                    </p>
+                </div>
+
+                <p class="text-secondary mt-3">
+                    Por seguridad de los menores, las visitas a las
+                    instalaciones se realizan únicamente con cita previa.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MAPA -->
+    <div class="text-center mt-5">
+
+        <h2 class="subtitulo">¿Dónde nos encontramos?</h2>
+
+        <p class="text-secondary">
+            Consulta nuestra ubicación en el siguiente mapa.
+        </p>
+
+        <div class="mapa">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3757.5067408877676!2d-99.12682702487834!3d19.64837483375518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f44031d42fef%3A0x385d8bf8e2c25cb9!2sCasa%20Hogar%20Nazareos%20IAP!5e0!3m2!1ses-419!2smx!4v1796409392557!5m2!1ses-419!2smx"
+                loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

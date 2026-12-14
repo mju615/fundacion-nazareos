@@ -1,0 +1,130 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Nosotros{% endblock %}
+
+{% block contenido %}
+
+<div class="nosotros container">
+
+    <!-- ENCABEZADO -->
+    <div class="nosotros-header text-center">
+        <h1>Conoce nuestro hogar</h1>
+        <p>
+            Un espacio donde el cariño, el respeto y la esperanza
+            forman parte de cada día.
+        </p>
+    </div>
+
+    <!-- QUIÉNES SOMOS -->
+    <div class="row align-items-center g-4 mb-5">
+
+        <div class="col-md-6">
+            <img src="{{ url_for('static', filename='img/casa.jpg') }}"
+                 class="nosotros-img"
+                 alt="Instalaciones de Casa Hogar Nazareos">
+        </div>
+
+        <div class="col-md-6">
+            <div class="nosotros-card">
+                <h2>¿Quiénes somos?</h2>
+                <h3>Casa Hogar Nazareos I.A.P.</h3>
+
+                <p>
+                    Somos una institución dedicada a brindar atención,
+                    protección y acompañamiento a niñas, niños y
+                    adolescentes que necesitan un entorno seguro.
+                </p>
+
+                <p>
+                    Nuestro propósito es ofrecer un hogar donde puedan
+                    desarrollarse, aprender y crecer con amor y respeto.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MISIÓN Y VISIÓN -->
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-6">
+            <div class="nosotros-card h-100">
+                <h2>Nuestra misión</h2>
+                <p>
+                    Brindar atención y formación integral a niñas,
+                    niños y adolescentes, promoviendo valores,
+                    educación y bienestar.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="nosotros-card h-100">
+                <h2>Nuestra visión</h2>
+                <p>
+                    Ser una institución que contribuya a construir
+                    un futuro con más oportunidades, esperanza
+                    y mejores condiciones de vida.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FRASE -->
+    <div class="nosotros-frase text-center">
+        <h2>Un hogar lleno de esperanza</h2>
+        <p>
+            Cada niño merece crecer con amor, cuidado y oportunidades.
+        </p>
+    </div>
+
+    <!-- GALERÍA -->
+    <div class="text-center nosotros-titulo mb-4">
+        <h2>Momentos de nuestro hogar</h2>
+        <p>Compartimos algunos espacios y actividades.</p>
+    </div>
+
+    <div class="row align-items-center g-4 mb-5">
+
+        <!-- DIVERSIÓN -->
+        <div class="col-md-4">
+            <div class="nosotros-galeria text-center">
+                <img
+                    src="{{ url_for('static', filename='img/Marionetas.jpg') }}"
+                    alt="Actividad recreativa"
+                    style="width:100%; height:190px; object-fit:cover; border-radius:12px;">
+
+                <h4 class="text-center p-3">Diversión</h4>
+            </div>
+        </div>
+
+        <!-- CONVIVENCIA -->
+        <div class="col-md-4">
+            <div class="nosotros-galeria text-center">
+                <img
+                    src="{{ url_for('static', filename='img/VariosNiños.webp') }}"
+                    alt="Convivencia"
+                    style="width:100%; height:270px; object-fit:cover; border-radius:12px;">
+
+                <h4 class="text-center p-3">Convivencia</h4>
+            </div>
+        </div>
+
+        <!-- NUESTRO EQUIPO -->
+        <div class="col-md-4">
+            <div class="nosotros-galeria text-center">
+                <img
+                    src="{{ url_for('static', filename='img/Equipo.jpg') }}"
+                    alt="Equipo de trabajo"
+                    style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+
+                <h4 class="text-center p-3">Nuestro equipo</h4>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

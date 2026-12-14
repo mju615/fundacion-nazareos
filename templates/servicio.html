@@ -1,0 +1,157 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Servicios{% endblock %}
+
+{% block contenido %}
+
+<div class="servicios container">
+
+    <!-- ENCABEZADO -->
+    <div class="servicios-header text-center">
+        <h1>Nuestros servicios y modalidades</h1>
+        <p>Un hogar donde cada niño merece crecer con amor, cuidado y oportunidades.</p>
+    </div>
+
+    <!-- MISION, VISION Y FILOSOFIA -->
+    <h2 class="titulo-servicios text-center mb-4">
+        Misión, visión y filosofía
+    </h2>
+
+    <div class="row g-4 text-center">
+
+        <div class="col-md-4">
+            <div class="servicio-card">
+                <img src="../static/img/JuguetesNiños.webp" alt="Actividades infantiles">
+                <h3>Visión</h3>
+                <p>
+                    Ser una institución de apoyo a niños y adolescentes,
+                    formando personas capaces, felices y comprometidas
+                    con la sociedad.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="servicio-card">
+                <img src="../static/img/Dormitorio niños.webp" alt="Dormitorio infantil">
+                <h3>Misión</h3>
+                <p>
+                    Brindar un hogar a niños y adolescentes,
+                    ofreciendo formación y acompañamiento
+                    basado en valores universales.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="servicio-card">
+                <img src="../static/img/ComederoNiños.webp" alt="Alimentación">
+                <h3>Filosofía</h3>
+                <p>
+                    Ofrecer atención, educación y apoyo afectivo,
+                    ayudando a cada menor a construir un
+                    proyecto de vida.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ESTRUCTURA ORGANIZACIONAL -->
+    <div class="servicios-header text-center">
+        <h2>Estructura organizacional</h2>
+        <p>Conoce las áreas que hacen posible nuestra labor.</p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+
+        <!-- EQUIPO HUMANO -->
+        <div class="col-lg-6">
+            <div class="servicio-card">
+
+                <h3>Nuestro equipo humano</h3>
+
+                <p>
+                    <strong>Representación legal y patronato:</strong>
+                    Encargados de la representación institucional.
+                </p>
+
+                <p>
+                    <strong>Dirección operativa:</strong>
+                    Supervisa el bienestar y las actividades diarias.
+                </p>
+
+                <p>
+                    <strong>Procuración de fondos:</strong>
+                    Gestiona apoyos y alianzas con donantes.
+                </p>
+
+                <p>
+                    <strong>Coordinación interna:</strong>
+                    Organiza actividades y programas.
+                </p>
+
+                <p>
+                    <strong>Equipo de atención:</strong>
+                    Personal de cuidado, cocina, psicología
+                    y apoyo educativo.
+                </p>
+
+            </div>
+        </div>
+
+        <!-- CARRUSEL DE IMAGENES -->
+        <div class="col-lg-6">
+
+            <div id="carruselServicios" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+
+                    <button type="button" data-bs-target="#carruselServicios" data-bs-slide-to="0" class="active">
+                    </button>
+
+                    <button type="button" data-bs-target="#carruselServicios" data-bs-slide-to="1">
+                    </button>
+
+                    <button type="button" data-bs-target="#carruselServicios" data-bs-slide-to="2">
+                    </button>
+
+                </div>
+
+                <div class="carousel-inner servicio-carrusel">
+
+                    <div class="carousel-item active">
+                        <img src="../static/img/LibrosNiños.webp" class="d-block w-100" alt="Libros y aprendizaje">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="../static/img/VariosNiños.webp" class="d-block w-100" alt="Actividades infantiles">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="../static/img/PinturaNiños.webp" class="d-block w-100" alt="Actividades artísticas">
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselServicios"
+                    data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselServicios"
+                    data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
